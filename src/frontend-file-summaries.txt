@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that wraps the WallpaperGallery with the Layout component.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching wallpaper data from the backend, including listing all wallpapers and fetching individual wallpaper details with proper type handling.",
+  "frontend/src/hooks/useWallpaperDownload.ts": "Custom hook that handles downloading wallpapers by converting ExternalBlob data to downloadable files with descriptive filenames.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component with hero banner, header, footer with caffeine.ai attribution, and anime-inspired gradient background styling.",
+  "frontend/src/components/WallpaperGallery.tsx": "Gallery component that displays wallpapers in a responsive grid with loading states, error handling, and empty state messaging.",
+  "frontend/src/components/WallpaperCard.tsx": "Individual wallpaper card component with thumbnail preview using ExternalBlob.getDirectURL(), resolution badge overlay, hover effects, and download button functionality.",
+  "frontend/src/index.css": "Global styles with vibrant anime-inspired OKLCH color system for both light and dark modes featuring electric blue, hot pink, and neon purple colors.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with anime-inspired design tokens, custom border radius values, glow shadows, and modern font families.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query client and wraps the App with InternetIdentityProvider for authentication context."
+}

@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Vibrant anime-inspired color palette - Light Mode */
+        --background: 0.98 0.01 270;
+        --foreground: 0.15 0.02 270;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0.02 270;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0.02 270;
+        
+        /* Electric Blue Primary */
+        --primary: 0.55 0.25 250;
+        --primary-foreground: 0.99 0 0;
+        
+        /* Hot Pink Secondary */
+        --secondary: 0.75 0.22 340;
+        --secondary-foreground: 0.99 0 0;
+        
+        /* Muted tones */
+        --muted: 0.95 0.01 270;
+        --muted-foreground: 0.50 0.02 270;
+        
+        /* Neon Purple Accent */
+        --accent: 0.65 0.28 290;
+        --accent-foreground: 0.99 0 0;
+        
+        --destructive: 0.60 0.25 25;
+        --destructive-foreground: 0.99 0 0;
+        
+        --border: 0.90 0.01 270;
+        --input: 0.90 0.01 270;
+        --ring: 0.55 0.25 250;
+        
+        --chart-1: 0.55 0.25 250;
+        --chart-2: 0.65 0.28 290;
+        --chart-3: 0.75 0.22 340;
+        --chart-4: 0.70 0.20 180;
+        --chart-5: 0.65 0.22 60;
+        
+        --sidebar: 0.98 0.01 270;
+        --sidebar-foreground: 0.15 0.02 270;
+        --sidebar-primary: 0.55 0.25 250;
+        --sidebar-primary-foreground: 0.99 0 0;
+        --sidebar-accent: 0.95 0.01 270;
+        --sidebar-accent-foreground: 0.15 0.02 270;
+        --sidebar-border: 0.90 0.01 270;
+        --sidebar-ring: 0.55 0.25 250;
+    }
+
+    .dark {
+        /* Dark mode with vibrant anime colors */
+        --background: 0.12 0.02 270;
+        --foreground: 0.98 0.01 270;
+        --card: 0.18 0.02 270;
+        --card-foreground: 0.98 0.01 270;
+        --popover: 0.15 0.02 270;
+        --popover-foreground: 0.98 0.01 270;
+        
+        /* Brighter primary for dark mode */
+        --primary: 0.65 0.28 250;
+        --primary-foreground: 0.12 0.02 270;
+        
+        /* Vibrant secondary */
+        --secondary: 0.80 0.25 340;
+        --secondary-foreground: 0.12 0.02 270;
+        
+        --muted: 0.22 0.02 270;
+        --muted-foreground: 0.70 0.02 270;
+        
+        /* Bright accent for dark mode */
+        --accent: 0.70 0.30 290;
+        --accent-foreground: 0.12 0.02 270;
+        
+        --destructive: 0.65 0.28 25;
+        --destructive-foreground: 0.12 0.02 270;
+        
+        --border: 0.25 0.02 270;
+        --input: 0.25 0.02 270;
+        --ring: 0.65 0.28 250;
+        
+        --chart-1: 0.65 0.28 250;
+        --chart-2: 0.70 0.30 290;
+        --chart-3: 0.80 0.25 340;
+        --chart-4: 0.75 0.22 180;
+        --chart-5: 0.70 0.25 60;
+        
+        --sidebar: 0.15 0.02 270;
+        --sidebar-foreground: 0.98 0.01 270;
+        --sidebar-primary: 0.65 0.28 250;
+        --sidebar-primary-foreground: 0.98 0.01 270;
+        --sidebar-accent: 0.22 0.02 270;
+        --sidebar-accent-foreground: 0.98 0.01 270;
+        --sidebar-border: 0.25 0.02 270;
+        --sidebar-ring: 0.65 0.28 250;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-bold;
+        letter-spacing: -0.02em;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}

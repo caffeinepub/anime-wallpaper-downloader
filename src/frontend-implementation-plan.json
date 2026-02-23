@@ -1,0 +1,70 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Rebuild Anime Wallpaper Gallery Frontend",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Rebuild the complete anime wallpaper download application with responsive gallery, wallpaper cards with resolution display, and one-click download functionality",
+      "acceptanceCriteria": [
+        "Gallery displays wallpapers in a responsive grid layout",
+        "Each wallpaper card shows thumbnail and resolution badge",
+        "Download button triggers immediate wallpaper download",
+        "Anime-inspired visual theme is consistently applied",
+        "Application works with Internet Identity authentication"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WallpaperGallery.tsx",
+          "operation": "modify",
+          "description": "Ensure the gallery component fetches wallpapers using the useWallpapers query hook and displays them in a responsive grid layout. Verify the component includes loading skeletons during data fetching and error handling for failed requests. The grid should use Tailwind responsive classes to adapt to different screen sizes. Use the blob-storage component's ExternalBlob.getDirectURL() method for displaying wallpaper thumbnails."
+        },
+        {
+          "path": "frontend/src/components/WallpaperCard.tsx",
+          "operation": "modify",
+          "description": "Ensure each wallpaper card displays the wallpaper thumbnail using ExternalBlob.getDirectURL(), shows the resolution badge as an overlay, includes hover effects with the anime-inspired glow shadow, and provides a download button that triggers the useWallpaperDownload hook. Verify the component's usage instructions for the blob-storage component before implementing. The card should maintain the electric blue, hot pink, and neon purple color palette."
+        },
+        {
+          "path": "frontend/src/hooks/useWallpaperDownload.ts",
+          "operation": "modify",
+          "description": "Ensure the download hook uses the blob-storage component's ExternalBlob.getBytes() method to fetch wallpaper data, creates a blob URL, and triggers a browser download with a properly formatted filename including the wallpaper title and resolution. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Ensure the React Query hooks properly fetch wallpaper data from the backend using the useActor hook. Verify that useWallpapers fetches all wallpaper titles via listWallpapers() and then fetches full wallpaper details (including ExternalBlob references) for each title using getWallpaper(). The hooks should handle loading states and errors appropriately."
+        },
+        {
+          "path": "frontend/src/hooks/useInternetIdentity.ts",
+          "operation": "modify",
+          "description": "Ensure the Internet Identity authentication context provider properly manages login state, stores identity in localStorage, and provides authentication methods to the application. The hook should initialize the AuthClient and handle the authentication lifecycle according to Internet Identity best practices."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Ensure the layout component includes the hero banner using the generated hero-banner image at frontend/public/assets/generated/hero-banner.dim_1920x400.png, applies the anime-inspired gradient background using the custom color palette (electric blue, hot pink, neon purple), and includes the footer with caffeine.ai attribution. The layout should wrap the main application content."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure the root App component renders the WallpaperGallery wrapped in the Layout component. The component should serve as the main entry point for the application UI."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Ensure the CSS file defines the anime-inspired color palette using CSS variables in OKLCH color space for both light and dark modes. The palette should include electric blue, hot pink, and neon purple colors that are used throughout the application via Tailwind's custom color classes."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Ensure the Tailwind configuration extends the default theme with custom colors mapped to the CSS variables defined in index.css, custom border radius values, glow shadow utilities for the anime-inspired hover effects, and font families. The configuration should enable the anime-themed design system throughout the application."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Ensure the application entry point sets up the React Query client with appropriate configuration, wraps the App component with the InternetIdentityProvider for authentication context, and renders the root component. This file should bootstrap the entire React application."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "build_request",
+  "title": "Rebuild anime wallpaper downloader",
+  "projectName": "Anime Wallpaper Gallery",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Rebuild the complete anime wallpaper download application with all existing features: wallpaper gallery with responsive grid layout, individual wallpaper cards with resolution display, and one-click download functionality",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Make it again. And I signed now"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Gallery displays wallpapers in a responsive grid layout",
+        "Each wallpaper card shows thumbnail and resolution badge",
+        "Download button triggers immediate wallpaper download",
+        "Anime-inspired visual theme is consistently applied",
+        "Application works with Internet Identity authentication"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain existing anime-inspired color palette (electric blue, hot pink, neon purple)",
+    "Preserve all existing wallpaper data and functionality",
+    "Keep Internet Identity authentication integration"
+  ],
+  "nonGoals": [
+    "Adding new features not present in the original application",
+    "Changing the visual design or color scheme",
+    "Modifying the authentication mechanism"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
